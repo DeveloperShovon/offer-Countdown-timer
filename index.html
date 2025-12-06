@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offer Countdown Timer</title>
+    
+
+    <style>
+        /* Basic Reset and Setup */
+body {
+    background-color: #242424; /* Dark background matching the image */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Main Container Styling */
+.flash-sale-container {
+    text-align: center;
+    padding: 20px;
+    color: #ffffff; /* Default text color */
+}
+
+/* Title Styling */
+.sale-title {
+    font-size: 3em;
+    font-weight: bold;
+    color: #ff6600; /* Bright orange color */
+    margin-bottom: 5px;
+}
+
+/* Urgency Text Styling */
+.sale-urgency {
+    font-size: 1.2em;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+/* Countdown Timer Layout */
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* Individual Timer Unit (Box) Styling */
+.timer-unit {
+    background-color: #ffffff;
+    color: #242424;
+    border-radius: 8px;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 5px;
+    padding: 10px 0;
+}
+
+/* Timer Value (Number) Styling */
+.timer-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    line-height: 1; /* Helps center the number */
+}
+
+/* Timer Label (Days, Hours, etc.) Styling */
+.timer-label {
+    font-size: 0.8em;
+    text-transform: uppercase;
+    color: #666666;
+    margin-top: 5px;
+}
+
+/* Separator (Colon) Styling */
+.timer-separator {
+    font-size: 3em;
+    color: #ffffff;
+    font-weight: 300; /* Makes the colon look lighter */
+    margin: 0 5px;
+}
+
+/* Shop Button Styling */
+.shop-button {
+    background-color: #ff6600; /* Orange background */
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.shop-button:hover {
+    background-color: #e65c00; /* Slightly darker orange on hover */
+}
+    </style>
+
+</head>
+<body>
+    <div class="flash-sale-container">
+    <h1 class="sale-title">Flash Sale</h1>
+    <p class="sale-urgency">Hurry! Offers end soon.</p>
+    <div class="countdown-timer">
+
+        <div class="timer-unit">
+            <span class="timer-value" id="days">0</span>
+            <span class="timer-label">Days</span>
+        </div>
+
+        <span class="timer-separator">:</span>
+
+        <div class="timer-unit">
+            <span class="timer-value" id="hours">0</span>
+            <span class="timer-label">Hours</span>
+        </div>
+
+        <span class="timer-separator">:</span>
+
+        <div class="timer-unit">
+            <span class="timer-value" id="minutes">0</span>
+            <span class="timer-label">Minutes</span>
+        </div>
+
+        <span class="timer-separator">:</span>
+
+        <div class="timer-unit">
+            <span class="timer-value" id="seconds">0</span>
+            <span class="timer-label">Seconds</span>
+        </div>
+
+    </div>
+    <button class="shop-button">Shop Flash Sale</button>
+</div>
+
+<script src="style.js"></script>
+</body>
+</html>
